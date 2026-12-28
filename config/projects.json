@@ -1,0 +1,85 @@
+{
+  "raw_base": "https://raw.githubusercontent.com/Akhilreddy-GIT/Akhilreddy-GIT/main",
+  "featured": [
+    {
+      "slug": "careerai",
+      "name": "CareerAI",
+      "status": "Public · Live demo",
+      "repo_url": "https://github.com/Akhilreddy-GIT/CareerAI",
+      "demo_url": "https://careerai-5yfz.onrender.com",
+      "demo_note": "Render free tier: allow ~30–40s for cold start; demo SQLite data resets on redeploy.",
+      "problem": "Helps job seekers score resumes against job descriptions, identify skill gaps, and rehearse role-specific interviews.",
+      "flow": ["Flask", "PyMuPDF", "Groq LLM", "SQLite/ORM"],
+      "stack": ["Flask", "SQLAlchemy", "Groq Llama 3.1", "PyMuPDF", "Flask-Limiter"],
+      "decision": "Used a server-rendered Flask app with bcrypt sessions and rate limiting, and documented its storage and provider limits."
+    },
+    {
+      "slug": "todo-api",
+      "name": "Todo API",
+      "status": "Public · Backend project",
+      "repo_url": "https://github.com/Akhilreddy-GIT/codsoft-todo-backend-fastapi",
+      "demo_url": null,
+      "demo_note": null,
+      "problem": "A task-management REST API supporting CRUD, completion filtering, priority fields, and title search.",
+      "flow": ["FastAPI", "Pydantic", "SQLAlchemy", "SQLite"],
+      "stack": ["FastAPI", "SQLAlchemy", "Pydantic", "SQLite", "Uvicorn"],
+      "decision": "Separated routes, controllers, models, and schemas; used explicit HTTP status codes and partial-update semantics."
+    },
+    {
+      "slug": "problem-solutions",
+      "name": "Problem-Solutions",
+      "status": "Public · Active · Auto-synced",
+      "repo_url": "https://github.com/Akhilreddy-GIT/Problem-Solutions",
+      "demo_url": null,
+      "demo_note": null,
+      "problem": "Archives solutions from five judges, grouped by platform, rating, and topic for structured practice review.",
+      "flow": ["Judges", "SolveBase", "Index", "C++"],
+      "stack": ["C++", "Codeforces", "LeetCode", "CodeChef", "GFG / CSES"],
+      "decision": "Organized by platform, rating, topic, and difficulty rather than a flat list, with automated SolveBase synchronization."
+    },
+    {
+      "slug": "machine-learning",
+      "name": "Machine-Learning",
+      "status": "Public · Early-stage learning",
+      "repo_url": "https://github.com/Akhilreddy-GIT/Machine-Learning",
+      "demo_url": null,
+      "demo_note": null,
+      "problem": "A hands-on study repository connecting machine-learning mathematics to algorithms implemented from scratch.",
+      "flow": ["Dataset", "NumPy", "MeraLR", "Predict"],
+      "stack": ["Python", "NumPy", "Pandas", "Scikit-learn (split)", "Linear algebra"],
+      "decision": "Coded the regression fit and predict equations directly in Python/NumPy instead of calling a library model."
+    }
+  ],
+  "references": [
+    {
+      "name": "InternHub",
+      "track": "Internship tracker · FastAPI + SQLAlchemy learning scope",
+      "status": "Referenced · not publicly linked",
+      "repo_url": null
+    },
+    {
+      "name": "Ledger API",
+      "track": "Named reference · scope not verified from public code",
+      "status": "Referenced · not publicly linked",
+      "repo_url": null
+    },
+    {
+      "name": "Secure Enterprise RAG Gateway",
+      "track": "Named RAG reference · scope not verified from public code",
+      "status": "Referenced · not publicly linked",
+      "repo_url": null
+    },
+    {
+      "name": "Interview Simulator",
+      "track": "Named reference · scope not verified from public code",
+      "status": "Referenced · not publicly linked",
+      "repo_url": null
+    },
+    {
+      "name": "Expiry Scanner",
+      "track": "Named reference · scope not verified from public code",
+      "status": "Referenced · not publicly linked",
+      "repo_url": null
+    }
+  ]
+}
