@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352" role="img" aria-labelledby="title desc">
+<title id="title">Conceptual backend request lifecycle</title>
+<desc id="desc">Request lifecycle: client, API layer, validation schemas, domain services, data access layer, and storage, with cross-cutting testing and observability.</desc>
+<defs>
+  <pattern id="s-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#182330" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="s-glow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#58E6C4" stop-opacity="0.18"/>
+    <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.05"/>
+    <stop offset="100%" stop-color="#0B0F14" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="s-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#58E6C4"/>
+    <stop offset="100%" stop-color="#38BDF8"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="350" rx="22" fill="#0B0F14" stroke="#243242" stroke-width="2"/>
+
+
+<text x="36.0" y="48.0" fill="#58E6C4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" letter-spacing="1.6">REQUEST LIFECYCLE</text>
+<text x="36.0" y="74.0" fill="#B2C1CE" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="18" font-weight="400">How I reason about boundaries when building backend features</text>
+<text x="1164.0" y="48.0" fill="#8A9BAA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="600" text-anchor="end" letter-spacing="1.2">CONCEPTUAL MODEL</text>
+<rect x="28.0" y="102.0" width="160.0" height="148.0" rx="15" fill="#101720" stroke="#243242" stroke-width="1.5"/>
+<rect x="42.0" y="116.0" width="34.0" height="24.0" rx="6" fill="#153A35"/>
+<text x="59.0" y="133.0" fill="#58E6C4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="middle">01</text>
+<text x="44.0" y="174.0" fill="#EDF3F5" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="19" font-weight="700">Client</text>
+<text x="44.0" y="201.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400">Web app · CLI</text>
+<text x="44.0" y="223.0" fill="#8A9BAA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400">API consumer</text>
+<line x1="190.0" y1="176.0" x2="206.0" y2="176.0" stroke="#58E6C4" stroke-width="1.6" opacity="0.75" stroke-linecap="round"/>
+<path d="M 205.0 172.0 L 211.0 176.0 L 205.0 180.0 Z" fill="#58E6C4"/>
+<circle r="2.6" fill="#EDF3F5"><animateMotion dur="2.8s" begin="-0.00s" repeatCount="indefinite" path="M 190.0 176.0 L 210.0 176.0"/></circle>
+<rect x="212.0" y="102.0" width="160.0" height="148.0" rx="15" fill="#101720" stroke="#243242" stroke-width="1.5"/>
+<rect x="226.0" y="116.0" width="34.0" height="24.0" rx="6" fill="#153A35"/>
+<text x="243.0" y="133.0" fill="#58E6C4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="middle">02</text>
+<text x="228.0" y="174.0" fill="#EDF3F5" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="19" font-weight="700">API Layer</text>
+<text x="228.0" y="201.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400">FastAPI / Flask</text>
+<text x="228.0" y="223.0" fill="#8A9BAA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400">Routes &amp; errors</text>
+<line x1="374.0" y1="176.0" x2="390.0" y2="176.0" stroke="#58E6C4" stroke-width="1.6" opacity="0.75" stroke-linecap="round"/>
+<path d="M 389.0 172.0 L 395.0 176.0 L 389.0 180.0 Z" fill="#58E6C4"/>
+<circle r="2.6" fill="#EDF3F5"><animateMotion dur="2.8s" begin="-0.46s" repeatCount="indefinite" path="M 374.0 176.0 L 394.0 176.0"/></circle>
+<rect x="396.0" y="102.0" width="160.0" height="148.0" rx="15" fill="#101720" stroke="#243242" stroke-width="1.5"/>
+<rect x="410.0" y="116.0" width="34.0" height="24.0" rx="6" fill="#153A35"/>
+<text x="427.0" y="133.0" fill="#58E6C4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="middle">03</text>
+<text x="412.0" y="174.0" fill="#EDF3F5" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="19" font-weight="700">Schemas</text>
+<text x="412.0" y="201.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400">Pydantic models</text>
+<text x="412.0" y="223.0" fill="#8A9BAA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400">Type checks</text>
+<line x1="558.0" y1="176.0" x2="574.0" y2="176.0" stroke="#58E6C4" stroke-width="1.6" opacity="0.75" stroke-linecap="round"/>
+<path d="M 573.0 172.0 L 579.0 176.0 L 573.0 180.0 Z" fill="#58E6C4"/>
+<circle r="2.6" fill="#EDF3F5"><animateMotion dur="2.8s" begin="-0.92s" repeatCount="indefinite" path="M 558.0 176.0 L 578.0 176.0"/></circle>
+<rect x="580.0" y="102.0" width="160.0" height="148.0" rx="15" fill="#101720" stroke="#243242" stroke-width="1.5"/>
+<rect x="594.0" y="116.0" width="34.0" height="24.0" rx="6" fill="#153A35"/>
+<text x="611.0" y="133.0" fill="#58E6C4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="middle">04</text>
+<text x="596.0" y="174.0" fill="#EDF3F5" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="19" font-weight="700">Services</text>
+<text x="596.0" y="201.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400">Business rules</text>
+<text x="596.0" y="223.0" fill="#8A9BAA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400">Transactions</text>
+<line x1="742.0" y1="176.0" x2="758.0" y2="176.0" stroke="#58E6C4" stroke-width="1.6" opacity="0.75" stroke-linecap="round"/>
+<path d="M 757.0 172.0 L 763.0 176.0 L 757.0 180.0 Z" fill="#58E6C4"/>
+<circle r="2.6" fill="#EDF3F5"><animateMotion dur="2.8s" begin="-1.38s" repeatCount="indefinite" path="M 742.0 176.0 L 762.0 176.0"/></circle>
+<rect x="764.0" y="102.0" width="160.0" height="148.0" rx="15" fill="#101720" stroke="#243242" stroke-width="1.5"/>
+<rect x="778.0" y="116.0" width="34.0" height="24.0" rx="6" fill="#153A35"/>
+<text x="795.0" y="133.0" fill="#58E6C4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="middle">05</text>
+<text x="780.0" y="174.0" fill="#EDF3F5" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="19" font-weight="700">Data Layer</text>
+<text x="780.0" y="201.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400">SQLAlchemy</text>
+<text x="780.0" y="223.0" fill="#8A9BAA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400">SQL queries</text>
+<line x1="926.0" y1="176.0" x2="942.0" y2="176.0" stroke="#58E6C4" stroke-width="1.6" opacity="0.75" stroke-linecap="round"/>
+<path d="M 941.0 172.0 L 947.0 176.0 L 941.0 180.0 Z" fill="#58E6C4"/>
+<circle r="2.6" fill="#EDF3F5"><animateMotion dur="2.8s" begin="-1.84s" repeatCount="indefinite" path="M 926.0 176.0 L 946.0 176.0"/></circle>
+<rect x="948.0" y="102.0" width="160.0" height="148.0" rx="15" fill="#101720" stroke="#243242" stroke-width="1.5"/>
+<rect x="962.0" y="116.0" width="34.0" height="24.0" rx="6" fill="#153A35"/>
+<text x="979.0" y="133.0" fill="#58E6C4" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="middle">06</text>
+<text x="964.0" y="174.0" fill="#EDF3F5" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="19" font-weight="700">Storage</text>
+<text x="964.0" y="201.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="400">PostgreSQL</text>
+<text x="964.0" y="223.0" fill="#8A9BAA" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400">SQLite</text>
+<rect x="28.0" y="274.0" width="1144.0" height="52.0" rx="12" fill="#101720" stroke="#243242" stroke-width="1.5"/>
+<circle cx="52" cy="300" r="4" fill="#38BDF8"/>
+<text x="66.0" y="305.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" letter-spacing="0.8">VALIDATE AT EDGES</text>
+<circle cx="392" cy="300" r="4" fill="#38BDF8"/>
+<text x="406.0" y="305.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" letter-spacing="0.8">KEEP RULES IN SERVICES</text>
+<circle cx="752" cy="300" r="4" fill="#38BDF8"/>
+<text x="766.0" y="305.0" fill="#B2C1CE" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" letter-spacing="0.8">MAKE QUERIES EXPLICIT</text>
+</svg>

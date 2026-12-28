@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Engineering identity terminal and focus areas</title>
+<desc id="desc">Terminal whoami summary: Akhil, CSE undergraduate graduating 2029, focusing on backend APIs, databases, applied AI, and algorithms.</desc>
+<defs>
+  <pattern id="s-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E8EEF4" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="s-glow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#087A5B" stop-opacity="0.14"/>
+    <stop offset="55%" stop-color="#0369A1" stop-opacity="0.05"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="s-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#087A5B"/>
+    <stop offset="100%" stop-color="#0369A1"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="388" rx="22" fill="#FFFFFF" stroke="#D5DEE8" stroke-width="2"/>
+
+
+<rect x="28.0" y="28.0" width="684.0" height="334.0" rx="18" fill="#F6F8FA" stroke="#D5DEE8" stroke-width="1.5"/>
+<rect x="28.0" y="28.0" width="684.0" height="44.0" rx="18" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1"/>
+<rect x="28.0" y="54.0" width="684.0" height="18.0" rx="14" fill="#EBF0F5"/>
+<circle cx="52" cy="50" r="5" fill="#E06C75" opacity="0.85"/>
+<circle cx="72" cy="50" r="5" fill="#E5C07B" opacity="0.85"/>
+<circle cx="92" cy="50" r="5" fill="#98C379" opacity="0.85"/>
+<text x="122.0" y="56.0" fill="#556676" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="500">akhil@github: ~/profile</text>
+<text x="52.0" y="112.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700">$</text>
+<text x="74.0" y="112.0" fill="#0E1722" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700">whoami</text>
+<rect x="142" y="95" width="10" height="21" fill="#087A5B"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></rect>
+<text x="52.0" y="144.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="500">Akhil · CSE undergraduate · GVPCDPGC · 2029</text>
+<text x="52.0" y="192.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="20" font-weight="700">$</text>
+<text x="74.0" y="192.0" fill="#0E1722" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700">cat engineering-focus.conf</text>
+<text x="54.0" y="232.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600">backend </text>
+<text x="196.0" y="232.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="400">=  FastAPI · REST APIs · Python services</text>
+<text x="54.0" y="261.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600">data    </text>
+<text x="196.0" y="261.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="400">=  SQL · PostgreSQL · SQLAlchemy models</text>
+<text x="54.0" y="290.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600">ai_ml   </text>
+<text x="196.0" y="290.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="400">=  LLM applications · RAG · ML foundations</text>
+<text x="54.0" y="319.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600">logic   </text>
+<text x="196.0" y="319.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="400">=  DSA · C++ · competitive programming</text>
+<text x="54.0" y="348.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600">systems </text>
+<text x="196.0" y="348.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="400">=  System design · database internals</text>
+<text x="54.0" y="377.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600">loop    </text>
+<text x="196.0" y="377.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" font-weight="400">=  learn · build · test · debug · refine</text>
+<rect x="736.0" y="28.0" width="436.0" height="334.0" rx="18" fill="#F6F8FA" stroke="#D5DEE8" stroke-width="1.5"/>
+<text x="764.0" y="70.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="1.5">CURRENT DIRECTION</text>
+<rect x="762.0" y="94.0" width="384.0" height="54.0" rx="11" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1"/>
+<text x="778.0" y="127.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700">01</text>
+<text x="816.0" y="117.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="17" font-weight="700">Backend Engineering</text>
+<text x="816.0" y="137.0" fill="#556676" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5" font-weight="400">API contracts, services, persistence</text>
+<rect x="762.0" y="156.0" width="384.0" height="54.0" rx="11" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1"/>
+<text x="778.0" y="189.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700">02</text>
+<text x="816.0" y="179.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="17" font-weight="700">AI-Native Applications</text>
+<text x="816.0" y="199.0" fill="#556676" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5" font-weight="400">Retrieval, tools, model workflows</text>
+<rect x="762.0" y="218.0" width="384.0" height="54.0" rx="11" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1"/>
+<text x="778.0" y="251.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700">03</text>
+<text x="816.0" y="241.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="17" font-weight="700">Data &amp; Query Layers</text>
+<text x="816.0" y="261.0" fill="#556676" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5" font-weight="400">Schema design, SQL, ORM trade-offs</text>
+<rect x="762.0" y="280.0" width="384.0" height="54.0" rx="11" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1"/>
+<text x="778.0" y="313.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700">04</text>
+<text x="816.0" y="303.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="17" font-weight="700">Problem Solving</text>
+<text x="816.0" y="323.0" fill="#556676" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="13.5" font-weight="400">Algorithms, complexity, contest practice</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title desc">
+<title id="title">CareerAI project card</title>
+<desc id="desc">CareerAI. Status: Public · Live demo. Helps job seekers score resumes against job descriptions, identify skill gaps, and rehearse role-specific interviews. Stack: Flask, SQLAlchemy, Groq Llama 3.1, PyMuPDF, Flask-Limiter.</desc>
+<defs>
+  <pattern id="s-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E8EEF4" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="s-glow" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#087A5B" stop-opacity="0.14"/>
+    <stop offset="55%" stop-color="#0369A1" stop-opacity="0.05"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="s-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#087A5B"/>
+    <stop offset="100%" stop-color="#0369A1"/>
+  </linearGradient>
+</defs>
+<rect x="1" y="1" width="1198" height="314" rx="22" fill="#FFFFFF" stroke="#D5DEE8" stroke-width="2"/>
+
+
+<rect x="1.0" y="28.0" width="5.0" height="46.0" rx="2" fill="#087A5B"/>
+<text x="34.0" y="58.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="31" font-weight="750" letter-spacing="-0.3">CareerAI</text>
+<rect x="968.0" y="32.0" width="196.0" height="32.0" rx="16" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1.2"/>
+<circle cx="986.0" cy="48" r="4.5" fill="#087A5B"/>
+<text x="998.0" y="53.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700">Public · Live demo</text>
+<text x="36.0" y="103.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">WHAT IT SOLVES</text>
+<text x="36.0" y="131.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="19" font-weight="500">Helps job seekers score resumes against job descriptions,</text>
+<text x="36.0" y="156.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="19" font-weight="500">identify skill gaps, and rehearse role-specific interviews.</text>
+<text x="36.0" y="203.0" fill="#0369A1" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">ENGINEERING DECISION</text>
+<text x="36.0" y="230.0" fill="#344454" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="17" font-weight="400">Used a server-rendered Flask app with bcrypt sessions and rate</text>
+<text x="36.0" y="254.0" fill="#344454" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="17" font-weight="400">limiting, and documented its storage and provider limits.</text>
+<text x="716.0" y="103.0" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">ARCHITECTURE FLOW</text>
+<rect x="716.0" y="114.0" width="98.5" height="44.0" rx="10" fill="#F6F8FA" stroke="#D5DEE8" stroke-width="1.2"/>
+<text x="765.2" y="141.0" fill="#0E1722" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700" text-anchor="middle">Flask</text>
+<line x1="816.5" y1="136.0" x2="829.5" y2="136.0" stroke="#087A5B" stroke-width="1.4" opacity="0.85" stroke-linecap="round"/>
+<path d="M 826.5 132.8 L 831.5 136.0 L 826.5 139.2 Z" fill="#087A5B"/>
+<rect x="832.5" y="114.0" width="98.5" height="44.0" rx="10" fill="#F6F8FA" stroke="#D5DEE8" stroke-width="1.2"/>
+<text x="881.8" y="141.0" fill="#0E1722" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700" text-anchor="middle">PyMuPDF</text>
+<line x1="933.0" y1="136.0" x2="946.0" y2="136.0" stroke="#087A5B" stroke-width="1.4" opacity="0.85" stroke-linecap="round"/>
+<path d="M 943.0 132.8 L 948.0 136.0 L 943.0 139.2 Z" fill="#087A5B"/>
+<rect x="949.0" y="114.0" width="98.5" height="44.0" rx="10" fill="#F6F8FA" stroke="#D5DEE8" stroke-width="1.2"/>
+<text x="998.2" y="141.0" fill="#0E1722" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700" text-anchor="middle">Groq LLM</text>
+<line x1="1049.5" y1="136.0" x2="1062.5" y2="136.0" stroke="#087A5B" stroke-width="1.4" opacity="0.85" stroke-linecap="round"/>
+<path d="M 1059.5 132.8 L 1064.5 136.0 L 1059.5 139.2 Z" fill="#087A5B"/>
+<rect x="1065.5" y="114.0" width="98.5" height="44.0" rx="10" fill="#F6F8FA" stroke="#D5DEE8" stroke-width="1.2"/>
+<text x="1114.8" y="141.0" fill="#0E1722" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="700" text-anchor="middle">SQLite/ORM</text>
+<text x="716.0" y="190.0" fill="#0369A1" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">STACK</text>
+<rect x="716.0" y="201.0" width="67.8" height="28.0" rx="8" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1.2"/><text x="729.0" y="219.7" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">Flask</text><rect x="791.9" y="201.0" width="109.7" height="28.0" rx="8" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1.2"/><text x="804.9" y="219.7" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">SQLAlchemy</text><rect x="909.5" y="201.0" width="143.2" height="28.0" rx="8" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1.2"/><text x="922.5" y="219.7" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">Groq Llama 3.1</text><rect x="1060.7" y="201.0" width="84.6" height="28.0" rx="8" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1.2"/><text x="1073.7" y="219.7" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">PyMuPDF</text><rect x="716.0" y="239.0" width="134.8" height="28.0" rx="8" fill="#EBF0F5" stroke="#D5DEE8" stroke-width="1.2"/><text x="729.0" y="257.7" fill="#087A5B" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">Flask-Limiter</text>
+<line x1="36.0" y1="280.0" x2="1164.0" y2="280.0" stroke="#D5DEE8" stroke-width="1.2" opacity="1.0" stroke-linecap="round"/>
+<text x="36.0" y="305.0" fill="#556676" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="500">repo: Akhilreddy-GIT/CareerAI</text>
+<text x="1112.0" y="305.0" fill="#087A5B" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="14" font-weight="700" text-anchor="end">Inspect code</text>
+<path d="M 1124 305 L 1134 295 M 1127 295 L 1134 295 L 1134 302" fill="none" stroke="#087A5B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
