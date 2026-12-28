@@ -1,0 +1,59 @@
+name: Refresh profile assets
+
+'on':
+  schedule:
+    # Off-peak daily refresh (02:23 UTC)
+    - cron: "23 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  PYTHONUTF8: "1"
+
+jobs:
+  generate-and-validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      # ubuntu-latest ships Python 3.12. All scripts use the standard library only.
+
+      - name: Generate static SVGs and project cards
+        run: |
+          python3 scripts/generate_static_assets.py
+          python3 scripts/generate_projects.py
+
+      - name: Refresh GitHub, LeetCode, and Codeforces SVGs
+        env:
+          # Automatic token provided by GitHub Actions; no personal access token needed.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_stats.py
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Validate README, SVGs, links, and workflow
+        run: python3 scripts/validate_profile.py
+
+      - name: Commit updated assets (if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data/stats-snapshot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh profile SVG assets"
+            git push || (git pull --rebase origin "${{ github.ref_name }}" && git push)
+          else
+            echo "All generated assets already up to date."
+          fi
