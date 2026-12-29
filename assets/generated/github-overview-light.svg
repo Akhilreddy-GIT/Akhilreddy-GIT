@@ -32,17 +32,17 @@
 <line x1="36.0" y1="146.0" x2="1164.0" y2="146.0" stroke="#D5DEE8" stroke-width="1.2" opacity="1.0" stroke-linecap="round"/>
 <text x="36.0" y="176.0" fill="#0369A1" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="0.9">LANGUAGE MIX · PUBLIC NON-FORK REPOSITORIES BY BYTES</text>
 <rect x="36.0" y="190.0" width="1128.0" height="16.0" rx="8" fill="#E6ECF2"/>
-<rect x="36.0" y="190.0" width="425.3" height="16.0" rx="0" fill="#087A5B"/>
-<rect x="461.3" y="190.0" width="318.1" height="16.0" rx="0" fill="#0369A1"/>
-<rect x="779.4" y="190.0" width="229.0" height="16.0" rx="0" fill="#0B8A63"/>
-<rect x="1008.3" y="190.0" width="155.7" height="16.0" rx="0" fill="#8A5A00"/>
+<rect x="36.0" y="190.0" width="529.0" height="16.0" rx="0" fill="#087A5B"/>
+<rect x="565.0" y="190.0" width="314.7" height="16.0" rx="0" fill="#0369A1"/>
+<rect x="879.7" y="190.0" width="169.2" height="16.0" rx="0" fill="#0B8A63"/>
+<rect x="1048.9" y="190.0" width="115.1" height="16.0" rx="0" fill="#8A5A00"/>
 <circle cx="41" cy="238" r="4.5" fill="#087A5B"/>
-<text x="52.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">HTML 37.7%</text>
-<circle cx="181" cy="238" r="4.5" fill="#0369A1"/>
-<text x="192.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">Python 28.2%</text>
+<text x="52.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">Python 46.9%</text>
+<circle cx="195" cy="238" r="4.5" fill="#0369A1"/>
+<text x="206.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">HTML 27.9%</text>
 <circle cx="335" cy="238" r="4.5" fill="#0B8A63"/>
-<text x="346.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">C++ 20.3%</text>
+<text x="346.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">C++ 15.0%</text>
 <circle cx="475" cy="238" r="4.5" fill="#8A5A00"/>
-<text x="486.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">JavaScript 13.8%</text>
-<text x="1164.0" y="176.0" fill="#556676" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="end">Verified 2026-12-28 · automated refresh</text>
+<text x="486.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">JavaScript 10.2%</text>
+<text x="1164.0" y="176.0" fill="#556676" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="end">Verified 2026-12-29 · automated refresh</text>
 </svg>
