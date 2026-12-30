@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="266" viewBox="0 0 1200 266" role="img" aria-labelledby="title desc">
 <title id="title">GitHub public overview and language mix</title>
-<desc id="desc">Public contributions in last 12 months: 767. Current streak 1 days, longest streak 19 days.</desc>
+<desc id="desc">Public contributions in last 12 months: 767. Current streak 0 days, longest streak 19 days.</desc>
 <defs>
   <pattern id="s-grid" width="32" height="32" patternUnits="userSpaceOnUse">
     <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E8EEF4" stroke-width="1"/>
@@ -21,7 +21,7 @@
 <text x="36.0" y="84.0" fill="#087A5B" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="46" font-weight="800">767</text>
 <text x="36.0" y="116.0" fill="#556676" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="0.8">PUBLIC CONTRIBUTIONS · 12 MO</text>
 <line x1="298.0" y1="34.0" x2="298.0" y2="126.0" stroke="#D5DEE8" stroke-width="1.5" opacity="1.0" stroke-linecap="round"/>
-<text x="318.0" y="84.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="46" font-weight="800">1 d</text>
+<text x="318.0" y="84.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="46" font-weight="800">0 d</text>
 <text x="318.0" y="116.0" fill="#556676" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="0.8">CURRENT STREAK</text>
 <line x1="580.0" y1="34.0" x2="580.0" y2="126.0" stroke="#D5DEE8" stroke-width="1.5" opacity="1.0" stroke-linecap="round"/>
 <text x="600.0" y="84.0" fill="#0E1722" font-family="'Inter','Segoe UI',system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="46" font-weight="800">19 d</text>
@@ -44,5 +44,5 @@
 <text x="346.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">C++ 15.0%</text>
 <circle cx="475" cy="238" r="4.5" fill="#8A5A00"/>
 <text x="486.0" y="243.0" fill="#344454" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13.5" font-weight="600">JavaScript 10.2%</text>
-<text x="1164.0" y="176.0" fill="#556676" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="end">Verified 2026-12-29 · automated refresh</text>
+<text x="1164.0" y="176.0" fill="#556676" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="end">Verified 2026-12-30 · automated refresh</text>
 </svg>
