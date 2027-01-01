@@ -11,7 +11,7 @@
         "solved": 24
       },
       "stale": false,
-      "verified_at": "2026-12-31"
+      "verified_at": "2027-01-01"
     },
     "github": {
       "data": {
@@ -1493,6 +1493,10 @@
           "2026-12-31": [
             0,
             0
+          ],
+          "2027-01-01": [
+            0,
+            0
           ]
         },
         "languages": [
@@ -1519,21 +1523,21 @@
         "total_contributions": 767
       },
       "stale": false,
-      "verified_at": "2026-12-31"
+      "verified_at": "2027-01-01"
     },
     "leetcode": {
       "data": {
-        "active_days": 68,
+        "active_days": 0,
         "contest_rating": null,
         "contests": null,
         "easy": 53,
         "hard": 3,
         "medium": 43,
         "solved": 99,
-        "streak": 15
+        "streak": 0
       },
       "stale": false,
-      "verified_at": "2026-12-31"
+      "verified_at": "2027-01-01"
     }
   },
   "version": 1
